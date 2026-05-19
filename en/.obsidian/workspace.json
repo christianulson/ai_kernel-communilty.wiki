@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d3dd118b655e4a55",
+        "id": "73e601237c9435a3",
         "type": "tabs",
         "children": [
           {
-            "id": "fc6f404b69b5496b",
+            "id": "7bef0d458fb2791a",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "icon": "lucide-file",
+              "title": "Nova aba"
             }
           }
         ]
@@ -176,8 +176,18 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "fc6f404b69b5496b",
+  "active": "7bef0d458fb2791a",
   "lastOpenFiles": [
-    "Welcome.md"
+    "2026-05-19.md",
+    "10-Desktop/index.md",
+    "12-Samples/index.md",
+    "13-Integrations/index.md",
+    "Sem título.canvas",
+    "06-Safety/index.md",
+    "05-Memory/index.md",
+    "_Sidebar.md",
+    "Welcome.md",
+    "_Footer.md",
+    "07-Emotions/index.md"
   ]
 }

@@ -41,20 +41,20 @@ krnlai chat --local
 
 | Seção | Descrição |
 |---------|-------------|
-| [[01-Getting-Started/index\|Primeiros Passos]] | Instalar, configurar, primeira execução |
-| [[02-CLI/index\|Referência da CLI]] | Todos os comandos e opções da CLI |
-| [[03-Architecture/index\|Arquitetura]] | Design do sistema e princípios |
-| [[04-Cognitive-Cycle/index\|Ciclo Cognitivo]] | Pipeline de processamento cognitivo de 10 etapas |
-| [[05-Memory/index\|Sistema de Memória]] | Memória episódica, semântica, operacional e emocional |
-| [[06-Safety/index\|Sistema de Segurança]] | 20 regras fundamentais, guarda adversarial, ética |
-| [[07-Emotions/index\|Sistema Emocional]] | Modelo VAD, dor/recompensa, memória emocional |
-| [[08-SDK/index\|Guia do SDK]] | Documentação dos SDKs Python e .NET |
-| [[09-API/index\|API Sidecar]] | Referência dos endpoints da API HTTP |
-| [[10-Desktop/index\|Aplicativos Desktop]] | Aplicativos desktop WPF e Tauri |
-| [[11-Editors/index\|Extensões de Editor]] | Extensões para VS Code e Visual Studio |
-| [[12-Samples/index\|Exemplos]] | Projetos de exemplo e padrões |
-| [[13-Integrations/index\|Integrações]] | LangChain, CrewAI, AutoGen, FastAPI |
-| [[14-Contributing/index\|Contribuindo]] | Como contribuir com o projeto |
+| [[01-Getting-Started/getting-started\|Primeiros Passos]] | Instalar, configurar, primeira execução |
+| [[02-CLI/cli-reference\|Referência da CLI]] | Todos os comandos e opções da CLI |
+| [[03-Architecture/architecture\|Arquitetura]] | Design do sistema e princípios |
+| [[04-Cognitive-Cycle/cognitive-cycle\|Ciclo Cognitivo]] | Pipeline de processamento cognitivo de 10 etapas |
+| [[05-Memory/memory-system\|Sistema de Memória]] | Memória episódica, semântica, operacional e emocional |
+| [[06-Safety/safety-system\|Sistema de Segurança]] | 20 regras fundamentais, guarda adversarial, ética |
+| [[07-Emotions/emotion-system\|Sistema Emocional]] | Modelo VAD, dor/recompensa, memória emocional |
+| [[08-SDK/sdk-guide\|Guia do SDK]] | Documentação dos SDKs Python e .NET |
+| [[09-API/sidecar-api\|API Sidecar]] | Referência dos endpoints da API HTTP |
+| [[10-Desktop/desktop-apps\|Aplicativos Desktop]] | Aplicativos desktop WPF e Tauri |
+| [[11-Editors/editor-extensions\|Extensões de Editor]] | Extensões para VS Code e Visual Studio |
+| [[12-Samples/samples\|Exemplos]] | Projetos de exemplo e padrões |
+| [[13-Integrations/integrations\|Integrações]] | LangChain, CrewAI, AutoGen, FastAPI |
+| [[14-Contributing/contributing\|Contribuindo]] | Como contribuir com o projeto |
 
 ## Comunidade
 

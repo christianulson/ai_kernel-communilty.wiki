@@ -68,7 +68,7 @@ This creates a project scaffold with a `CognitiveAgent` template, a policy file,
 
 ## Next Steps
 
-- Explore the [[02-CLI/index|CLI Reference]]
-- Understand the [[04-Cognitive-Cycle/index|Cognitive Cycle]]
-- Learn about the [[06-Safety/index|Safety System]]
-- Build with the [[08-SDK/index|SDK]]
+- Explore the [[02-CLI/cli-reference|CLI Reference]]
+- Understand the [[04-Cognitive-Cycle/cognitive-cycle|Cognitive Cycle]]
+- Learn about the [[06-Safety/safety-system|Safety System]]
+- Build with the [[08-SDK/sdk-guide|SDK]]

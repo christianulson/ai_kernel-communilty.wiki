@@ -63,7 +63,7 @@ Every agent run flows through layered safety checks:
 3. **Ethical Enforcer** — Validates against ethical principles
 4. **Rate Limiting** — Prevents abuse and resource exhaustion
 
-For detailed safety documentation, see [[06-Safety/index|Safety System]].
+For detailed safety documentation, see [[06-Safety/safety-system|Safety System]].
 
 ## Technology Stack
 
