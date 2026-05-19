@@ -41,20 +41,20 @@ krnlai chat --local
 
 | Seção | Descrição |
 |---------|-------------|
-| [[01-Getting-Started/index\|Primeiros Passos]] | Instalar, configurar, primeira execução |
-| [[02-CLI/index\|Referência da CLI]] | Todos os comandos e opções da CLI |
-| [[03-Architecture/index\|Arquitetura]] | Design do sistema e princípios |
-| [[04-Cognitive-Cycle/index\|Ciclo Cognitivo]] | Pipeline de processamento cognitivo de 10 etapas |
-| [[05-Memory/index\|Sistema de Memória]] | Memória episódica, semântica, operacional e emocional |
-| [[06-Safety/index\|Sistema de Segurança]] | 20 regras fundamentais, guarda adversarial, ética |
-| [[07-Emotions/index\|Sistema Emocional]] | Modelo VAD, dor/recompensa, memória emocional |
-| [[08-SDK/index\|Guia do SDK]] | Documentação dos SDKs Python e .NET |
-| [[09-API/index\|API Sidecar]] | Referência dos endpoints da API HTTP |
-| [[10-Desktop/index\|Aplicativos Desktop]] | Aplicativos desktop WPF e Tauri |
-| [[11-Editors/index\|Extensões de Editor]] | Extensões para VS Code e Visual Studio |
-| [[12-Samples/index\|Exemplos]] | Projetos de exemplo e padrões |
-| [[13-Integrations/index\|Integrações]] | LangChain, CrewAI, AutoGen, FastAPI |
-| [[14-Contributing/index\|Contribuindo]] | Como contribuir com o projeto |
+| [Primeiros Passos](01-Getting-Started/index.md) | Instalar, configurar, primeira execução |
+| [Referência da CLI](02-CLI/index.md) | Todos os comandos e opções da CLI |
+| [Arquitetura](03-Architecture/index.md) | Design do sistema e princípios |
+| [Ciclo Cognitivo](04-Cognitive-Cycle/index.md) | Pipeline de processamento cognitivo de 10 etapas |
+| [Sistema de Memória](05-Memory/index.md) | Memória episódica, semântica, operacional e emocional |
+| [Sistema de Segurança](06-Safety/index.md) | 20 regras fundamentais, guarda adversarial, ética |
+| [Sistema Emocional](07-Emotions/index.md) | Modelo VAD, dor/recompensa, memória emocional |
+| [Guia do SDK](08-SDK/index.md) | Documentação dos SDKs Python e .NET |
+| [API Sidecar](09-API/index.md) | Referência dos endpoints da API HTTP |
+| [Aplicativos Desktop](10-Desktop/index.md) | Aplicativos desktop WPF e Tauri |
+| [Extensões de Editor](11-Editors/index.md) | Extensões para VS Code e Visual Studio |
+| [Exemplos](12-Samples/index.md) | Projetos de exemplo e padrões |
+| [Integrações](13-Integrations/index.md) | LangChain, CrewAI, AutoGen, FastAPI |
+| [Contribuindo](14-Contributing/index.md) | Como contribuir com o projeto |
 
 ## Comunidade
 

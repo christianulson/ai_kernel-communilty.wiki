@@ -63,7 +63,7 @@ Toda execucao de agente passa por verificacoes de seguranca em camadas:
 3. **Aplicador Etico** — Valida contra principios eticos
 4. **Limitacao de Taxa** — Previne abuso e exaustao de recursos
 
-Para documentacao detalhada de seguranca, veja [[06-Safety/index|Sistema de Seguranca]].
+Para documentacao detalhada de seguranca, veja [Sistema de Seguranca](06-Safety/index.md).
 
 ## Pilha de Tecnologia
 

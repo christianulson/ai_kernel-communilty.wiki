@@ -41,20 +41,20 @@ krnlai chat --local
 
 | Section | Description |
 |---------|-------------|
-| [[01-Getting-Started/index\|Getting Started]] | Install, configure, first run |
-| [[02-CLI/index\|CLI Reference]] | All CLI commands and options |
-| [[03-Architecture/index\|Architecture]] | System design and principles |
-| [[04-Cognitive-Cycle/index\|Cognitive Cycle]] | 10-step cognitive processing pipeline |
-| [[05-Memory/index\|Memory System]] | Episodic, semantic, working, emotional memory |
-| [[06-Safety/index\|Safety System]] | 20 fundamental rules, adversarial guard, ethics |
-| [[07-Emotions/index\|Emotion System]] | VAD model, pain/reward, emotional memory |
-| [[08-SDK/index\|SDK Guide]] | Python and .NET SDK documentation |
-| [[09-API/index\|Sidecar API]] | HTTP API endpoints reference |
-| [[10-Desktop/index\|Desktop Apps]] | WPF and Tauri desktop applications |
-| [[11-Editors/index\|Editor Extensions]] | VS Code and Visual Studio extensions |
-| [[12-Samples/index\|Samples]] | Example projects and patterns |
-| [[13-Integrations/index\|Integrations]] | LangChain, CrewAI, AutoGen, FastAPI |
-| [[14-Contributing/index\|Contributing]] | How to contribute to the project |
+| [Getting Started](01-Getting-Started/index.md) | Install, configure, first run |
+| [CLI Reference](02-CLI/index.md) | All CLI commands and options |
+| [Architecture](03-Architecture/index.md) | System design and principles |
+| [Cognitive Cycle](04-Cognitive-Cycle/index.md) | 10-step cognitive processing pipeline |
+| [Memory System](05-Memory/index.md) | Episodic, semantic, working, emotional memory |
+| [Safety System](06-Safety/index.md) | 20 fundamental rules, adversarial guard, ethics |
+| [Emotion System](07-Emotions/index.md) | VAD model, pain/reward, emotional memory |
+| [SDK Guide](08-SDK/index.md) | Python and .NET SDK documentation |
+| [Sidecar API](09-API/index.md) | HTTP API endpoints reference |
+| [Desktop Apps](10-Desktop/index.md) | WPF and Tauri desktop applications |
+| [Editor Extensions](11-Editors/index.md) | VS Code and Visual Studio extensions |
+| [Samples](12-Samples/index.md) | Example projects and patterns |
+| [Integrations](13-Integrations/index.md) | LangChain, CrewAI, AutoGen, FastAPI |
+| [Contributing](14-Contributing/index.md) | How to contribute to the project |
 
 ## Community
 

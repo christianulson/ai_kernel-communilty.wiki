@@ -1,24 +1,24 @@
 ## Documentacao Krnl-AI
 
-- [[Welcome|Inicio]]
-- [[01-Getting-Started/index|Primeiros Passos]]
-  - [[01-Getting-Started/configuration|Configuracao]]
-- [[02-CLI/index|Referencia da CLI]]
-  - [[02-CLI/tui|TUI]]
-- [[03-Architecture/index|Arquitetura]]
-  - [[03-Architecture/kernel-vs-gateway|Kernel vs Gateway]]
-- [[04-Cognitive-Cycle/index|Ciclo Cognitivo]]
-- [[05-Memory/index|Sistema de Memoria]]
-- [[06-Safety/index|Sistema de Seguranca]]
-- [[07-Emotions/index|Sistema Emocional]]
-- [[08-SDK/index|Guia do SDK]]
-- [[09-API/index|API Sidecar]]
-- [[10-Desktop/index|Apps Desktop]]
-- [[11-Editors/index|Extensoes de Editor]]
-- [[12-Samples/index|Exemplos]]
-- [[13-Integrations/index|Integracoes]]
-- [[14-Contributing/index|Contribuindo]]
+- [Inicio](Welcome.md)
+- [Primeiros Passos](01-Getting-Started/index.md)
+  - [Configuracao](01-Getting-Started/configuration.md)
+- [Referencia da CLI](02-CLI/index.md)
+  - [TUI](02-CLI/tui.md)
+- [Arquitetura](03-Architecture/index.md)
+  - [Kernel vs Gateway](03-Architecture/kernel-vs-gateway.md)
+- [Ciclo Cognitivo](04-Cognitive-Cycle/index.md)
+- [Sistema de Memoria](05-Memory/index.md)
+- [Sistema de Seguranca](06-Safety/index.md)
+- [Sistema Emocional](07-Emotions/index.md)
+- [Guia do SDK](08-SDK/index.md)
+- [API Sidecar](09-API/index.md)
+- [Apps Desktop](10-Desktop/index.md)
+- [Extensoes de Editor](11-Editors/index.md)
+- [Exemplos](12-Samples/index.md)
+- [Integracoes](13-Integrations/index.md)
+- [Contribuindo](14-Contributing/index.md)
 
 ---
 
-[[comparative-matrix|Matriz Comparativa]]
+[Matriz Comparativa](comparative-matrix.md)
