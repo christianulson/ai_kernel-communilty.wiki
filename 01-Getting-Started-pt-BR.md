@@ -68,7 +68,7 @@ Isso cria um scaffold de projeto com um template `CognitiveAgent`, um arquivo de
 
 ## Proximos Passos
 
-- Explore a [Referencia da CLI](02-CLI/index.md)
-- Entenda o [Ciclo Cognitivo](04-Cognitive-Cycle/index.md)
-- Aprenda sobre o [Sistema de Seguranca](06-Safety/index.md)
-- Construa com o [SDK](08-SDK/index.md)
+- Explore a [Referencia da CLI](02-CLI-pt-BR.md)
+- Entenda o [Ciclo Cognitivo](04-Cognitive-Cycle-pt-BR.md)
+- Aprenda sobre o [Sistema de Seguranca](06-Safety-pt-BR.md)
+- Construa com o [SDK](08-SDK-pt-BR.md)
