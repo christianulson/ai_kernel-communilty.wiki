@@ -10,8 +10,8 @@ Krnl-AI is a cognitive runtime for building intelligent agents with persistent m
 
 | Idioma / Language | Link |
 |------------------|------|
-| 🇧🇷 **Portugues (Brasil)** | [Documentacao em Portugues](Welcome-pt-BR.md) |
-| 🇺🇸 **English** | [English Documentation](Welcome.md) |
+| 🇧🇷 **Portugues (Brasil)** | [[pt-br/Welcome|Documentacao em Portugues]] |
+| 🇺🇸 **English** | [[en/Welcome|English Documentation]] |
 
 ---
 
