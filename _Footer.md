@@ -1,4 +1,3 @@
 ---
 
-🇺🇸 Krnl-AI Community — MIT License
-🇧🇷 Krnl-AI Community — Licenca MIT
+Krnl-AI Community — MIT License
