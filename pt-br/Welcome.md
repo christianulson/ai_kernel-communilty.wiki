@@ -41,20 +41,20 @@ krnlai chat --local
 
 | Seção | Descrição |
 |---------|-------------|
-| [[01-Getting-Started/getting-started\|Primeiros Passos]] | Instalar, configurar, primeira execução |
-| [[02-CLI/cli-reference\|Referência da CLI]] | Todos os comandos e opções da CLI |
-| [[03-Architecture/architecture\|Arquitetura]] | Design do sistema e princípios |
-| [[04-Cognitive-Cycle/cognitive-cycle\|Ciclo Cognitivo]] | Pipeline de processamento cognitivo de 10 etapas |
-| [[05-Memory/memory-system\|Sistema de Memória]] | Memória episódica, semântica, operacional e emocional |
-| [[06-Safety/safety-system\|Sistema de Segurança]] | 20 regras fundamentais, guarda adversarial, ética |
-| [[07-Emotions/emotion-system\|Sistema Emocional]] | Modelo VAD, dor/recompensa, memória emocional |
-| [[08-SDK/sdk-guide\|Guia do SDK]] | Documentação dos SDKs Python e .NET |
-| [[09-API/sidecar-api\|API Sidecar]] | Referência dos endpoints da API HTTP |
-| [[10-Desktop/desktop-apps\|Aplicativos Desktop]] | Aplicativos desktop WPF e Tauri |
-| [[11-Editors/editor-extensions\|Extensões de Editor]] | Extensões para VS Code e Visual Studio |
-| [[12-Samples/samples\|Exemplos]] | Projetos de exemplo e padrões |
-| [[13-Integrations/integrations\|Integrações]] | LangChain, CrewAI, AutoGen, FastAPI |
-| [[14-Contributing/contributing\|Contribuindo]] | Como contribuir com o projeto |
+| [Primeiros Passos](01-Getting-Started/getting-started.md) | Instalar, configurar, primeira execução |
+| [Referência da CLI](02-CLI/cli-reference.md) | Todos os comandos e opções da CLI |
+| [Arquitetura](03-Architecture/architecture.md) | Design do sistema e princípios |
+| [Ciclo Cognitivo](04-Cognitive-Cycle/cognitive-cycle.md) | Pipeline de processamento cognitivo de 10 etapas |
+| [Sistema de Memória](05-Memory/memory-system.md) | Memória episódica, semântica, operacional e emocional |
+| [Sistema de Segurança](06-Safety/safety-system.md) | 20 regras fundamentais, guarda adversarial, ética |
+| [Sistema Emocional](07-Emotions/emotion-system.md) | Modelo VAD, dor/recompensa, memória emocional |
+| [Guia do SDK](08-SDK/sdk-guide.md) | Documentação dos SDKs Python e .NET |
+| [API Sidecar](09-API/sidecar-api.md) | Referência dos endpoints da API HTTP |
+| [Aplicativos Desktop](10-Desktop/desktop-apps.md) | Aplicativos desktop WPF e Tauri |
+| [Extensões de Editor](11-Editors/editor-extensions.md) | Extensões para VS Code e Visual Studio |
+| [Exemplos](12-Samples/samples.md) | Projetos de exemplo e padrões |
+| [Integrações](13-Integrations/integrations.md) | LangChain, CrewAI, AutoGen, FastAPI |
+| [Contribuindo](14-Contributing/contributing.md) | Como contribuir com o projeto |
 
 ## Comunidade
 

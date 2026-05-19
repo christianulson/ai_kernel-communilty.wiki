@@ -1,45 +1,45 @@
 ## 🇺🇸 Krnl-AI Docs
 
-- [[Welcome|Home]]
-- [[01-Getting-Started/getting-started|Getting Started]]
-  - [[01-Getting-Started/configuration|Configuration]]
-- [[02-CLI/cli-reference|CLI Reference]]
-  - [[02-CLI/tui|TUI]]
-- [[03-Architecture/architecture|Architecture]]
-  - [[03-Architecture/kernel-vs-gateway|Kernel vs Gateway]]
-- [[04-Cognitive-Cycle/cognitive-cycle|Cognitive Cycle]]
-- [[05-Memory/memory-system|Memory System]]
-- [[06-Safety/safety-system|Safety System]]
-- [[07-Emotions/emotion-system|Emotion System]]
-- [[08-SDK/sdk-guide|SDK Guide]]
-- [[09-API/sidecar-api|Sidecar API]]
-- [[10-Desktop/desktop-apps|Desktop Apps]]
-- [[11-Editors/editor-extensions|Editor Extensions]]
-- [[12-Samples/samples|Samples]]
-- [[13-Integrations/integrations|Integrations]]
-- [[14-Contributing/contributing|Contributing]]
-- [[comparative-matrix|Comparative Matrix]]
+- [Home](en/Welcome.md)
+- [Getting Started](en/01-Getting-Started/getting-started.md)
+  - [Configuration](en/01-Getting-Started/configuration.md)
+- [CLI Reference](en/02-CLI/cli-reference.md)
+  - [TUI](en/02-CLI/tui.md)
+- [Architecture](en/03-Architecture/architecture.md)
+  - [Kernel vs Gateway](en/03-Architecture/kernel-vs-gateway.md)
+- [Cognitive Cycle](en/04-Cognitive-Cycle/cognitive-cycle.md)
+- [Memory System](en/05-Memory/memory-system.md)
+- [Safety System](en/06-Safety/safety-system.md)
+- [Emotion System](en/07-Emotions/emotion-system.md)
+- [SDK Guide](en/08-SDK/sdk-guide.md)
+- [Sidecar API](en/09-API/sidecar-api.md)
+- [Desktop Apps](en/10-Desktop/desktop-apps.md)
+- [Editor Extensions](en/11-Editors/editor-extensions.md)
+- [Samples](en/12-Samples/samples.md)
+- [Integrations](en/13-Integrations/integrations.md)
+- [Contributing](en/14-Contributing/contributing.md)
+- [Comparative Matrix](en/comparative-matrix.md)
 
 ---
 
 ## 🇧🇷 Documentacao Krnl-AI
 
-- [[Welcome|Inicio]]
-- [[01-Getting-Started/getting-started|Primeiros Passos]]
-  - [[01-Getting-Started/configuration|Configuracao]]
-- [[02-CLI/cli-reference|Referencia da CLI]]
-  - [[02-CLI/tui|TUI]]
-- [[03-Architecture/architecture|Arquitetura]]
-  - [[03-Architecture/kernel-vs-gateway|Kernel vs Gateway]]
-- [[04-Cognitive-Cycle/cognitive-cycle|Ciclo Cognitivo]]
-- [[05-Memory/memory-system|Sistema de Memoria]]
-- [[06-Safety/safety-system|Sistema de Seguranca]]
-- [[07-Emotions/emotion-system|Sistema Emocional]]
-- [[08-SDK/sdk-guide|Guia do SDK]]
-- [[09-API/sidecar-api|API Sidecar]]
-- [[10-Desktop/desktop-apps|Apps Desktop]]
-- [[11-Editors/editor-extensions|Extensoes de Editor]]
-- [[12-Samples/samples|Exemplos]]
-- [[13-Integrations/integrations|Integracoes]]
-- [[14-Contributing/contributing|Contribuindo]]
-- [[comparative-matrix|Matriz Comparativa]]
+- [Inicio](pt-br/Welcome.md)
+- [Primeiros Passos](pt-br/01-Getting-Started/getting-started.md)
+  - [Configuracao](pt-br/01-Getting-Started/configuration.md)
+- [Referencia da CLI](pt-br/02-CLI/cli-reference.md)
+  - [TUI](pt-br/02-CLI/tui.md)
+- [Arquitetura](pt-br/03-Architecture/architecture.md)
+  - [Kernel vs Gateway](pt-br/03-Architecture/kernel-vs-gateway.md)
+- [Ciclo Cognitivo](pt-br/04-Cognitive-Cycle/cognitive-cycle.md)
+- [Sistema de Memoria](pt-br/05-Memory/memory-system.md)
+- [Sistema de Seguranca](pt-br/06-Safety/safety-system.md)
+- [Sistema Emocional](pt-br/07-Emotions/emotion-system.md)
+- [Guia do SDK](pt-br/08-SDK/sdk-guide.md)
+- [API Sidecar](pt-br/09-API/sidecar-api.md)
+- [Apps Desktop](pt-br/10-Desktop/desktop-apps.md)
+- [Extensoes de Editor](pt-br/11-Editors/editor-extensions.md)
+- [Exemplos](pt-br/12-Samples/samples.md)
+- [Integracoes](pt-br/13-Integrations/integrations.md)
+- [Contribuindo](pt-br/14-Contributing/contributing.md)
+- [Matriz Comparativa](pt-br/comparative-matrix.md)
