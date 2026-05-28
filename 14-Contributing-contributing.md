@@ -46,6 +46,9 @@ pytest
 
 ### Web/Tauri
 
+- `Community/src/KrnlAI.Desktop.Tauri` contains the cross-platform desktop surface
+- Desktop work now includes auth state, API keys, privacy controls, and P2P/WebRTC signaling docs
+
 ```bash
 cd src/KrnlAI.Desktop.Tauri
 npm install

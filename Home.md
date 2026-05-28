@@ -1,6 +1,6 @@
 # Krnl-AI
 
-A cognitive runtime for building intelligent agents with persistent memory, safety checks, evolving skills, and developer tooling — all running locally.
+A cognitive runtime for building intelligent agents with persistent memory, safety checks, evolving skills, developer tooling, and peer-to-peer desktop flows — all running locally.
 
 ---
 
@@ -30,8 +30,8 @@ krnlai chat --local
 | [Safety System](06-Safety-safety-system) | 20 fundamental rules, guardrails |
 | [Emotion System](07-Emotions-emotion-system) | VAD model, pain/reward |
 | [SDK Guide](08-SDK-sdk-guide) | Python and .NET SDK |
-| [Sidecar API](09-API-sidecar-api) | HTTP API endpoints |
-| [Desktop Apps](10-Desktop-desktop-apps) | WPF and Tauri apps |
+| [Sidecar API](09-API-sidecar-api) | HTTP API endpoints and P2P signaling |
+| [Desktop Apps](10-Desktop-desktop-apps) | WPF and Tauri apps, API keys, privacy, and P2P |
 | [Editor Extensions](11-Editors-editor-extensions) | VS Code and Visual Studio |
 | [Samples](12-Samples-samples) | Example projects |
 | [Integrations](13-Integrations-integrations) | LangChain, CrewAI, AutoGen |
