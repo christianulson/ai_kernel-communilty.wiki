@@ -26,7 +26,7 @@ krnlai chat --local
 | [Architecture](03-Architecture-architecture) | System design and principles |
 | [Kernel vs Gateway](03-Architecture-kernel-vs-gateway) | Separation of powers |
 | [Cognitive Cycle](04-Cognitive-Cycle-cognitive-cycle) | 10-step processing pipeline |
-| [Memory System](05-Memory-memory-system) | Episodic, semantic, working, emotional |
+| [Memory System](05-Memory-memory-system) | Episodic, semantic, procedural, working, emotional, autobiographical, prospective |
 | [Safety System](06-Safety-safety-system) | 20 fundamental rules, guardrails |
 | [Emotion System](07-Emotions-emotion-system) | VAD model, pain/reward |
 | [SDK Guide](08-SDK-sdk-guide) | Python and .NET SDK |

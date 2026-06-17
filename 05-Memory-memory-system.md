@@ -125,6 +125,7 @@ When recalling information, the kernel ranks memory items using multiple signals
 - **Emotional salience** — Emotional impact of the memory
 - **Temporal pattern** — Seasonal or cyclic patterns
 - **Analogical match** — Similarity to past situations
+- **Neural attention** — Learned relevance scoring via neural attention network
 
 ## CLI Memory Commands
 
